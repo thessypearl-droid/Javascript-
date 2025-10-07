@@ -1,0 +1,136 @@
+.hover-box:hover {
+      background-color: darkcyan;
+      color:black; / Optional:makes text readable on dark green /
+    }
+      .hover-box {
+ background-color:skyblue;
+ font-size: 19px;
+ color: white;
+}
+.ticket, .happy, .poster {
+  background: transparent !important;
+}
+.ticket { 
+  display: flex;
+   flex-wrap: wrap;
+    gap: 20px;
+     padding: 20px;
+      background: skyblue;
+       justify-content: center;
+       } 
+.ticket img { 
+  flex: 1 1 300px;
+   border-radius: 8px;
+    border: 2px solid black;
+     box-shadow: 0 0 12px rgba(0,0,0,0.6);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+     }
+.ticket img:hover {
+   transform: rotate(-2deg) scale(1.03);
+    box-shadow: 0 0 20px rgba(255,255,255,0.8);
+   } 
+.happy {
+   display: flex;
+    flex-wrap: wrap;
+     gap: 16px;
+      padding: 20px;
+       background: skyblue;
+        /* subtle light background */
+         justify-content: center;
+         } 
+.happy img {
+   max-width: 280px;
+    /* fixed max width */ 
+    height: auto;
+     /* keeps natural proportions */
+      border-radius: 10px;
+       border: 1px solid #ccc;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+         transition: transform 0.3s ease, box-shadow 0.3s ease;
+         } 
+.happy img:hover { 
+  transform: scale(1.05);
+   box-shadow: 0 8px 18px rgba(0,0,0,0.25);
+   } 
+.poster {
+   display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+     gap: 24px;
+      padding: 30px;
+       background: skyblue;
+        justify-items: center;
+       } 
+.poster img {
+   width: 100%;
+    max-width: 400px;
+     border-radius: 20px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+       transition: transform 0.3s ease, box-shadow 0.3s ease;
+       } 
+.poster img:hover {
+   transform: scale(1.05) rotate(1deg);
+    box-shadow: 0 12px 28px rgba(0,0,0,0.4);
+  }
+.video-background {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  z-index: -1; /* makes sure it stays behind other content */
+}
+.video-background video {
+  min-width: 100%;
+  min-height: 100%;
+  object-fit: cover; /* fills the background properly */
+}
+.img {
+   animation: spin 20s linear infinite;
+}
+    @keyframes spin {
+        from {
+            transform: translate Y (0);
+        }
+        to {
+            transform: translate Y (180);
+        }
+    }
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+  }
+
+  .half {
+    width: 50%;
+    padding: 20px;
+    box-sizing: border-box;
+  }
+
+  form input, form textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    box-sizing: border-box;
+  }
+
+  button {
+    padding: 10px 20px;
+    background-color: #007bff;
+    border: none;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+  }
+
+  button:hover {
+    background-color: #0056b3;
+  }
+
+  @media (max-width: 768px) {
+    .half {
+      width: 100%; /* Stack vertically on small screens */
+    }
+  }
